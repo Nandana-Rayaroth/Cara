@@ -1,0 +1,1157 @@
+@font-face {
+    font-family: 'EB Garamond';
+    src: url(fonts/yMJRMIlvYZ3Jn1Y30Aq7dy0.woff2);
+}
+@font-face {
+    font-family: 'Sedan SC';
+    src: url(fonts/SlGUmQSNjdsmc35JDF1K5GR1SDk.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #E3E6F3;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+header{
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+}
+.navBar{
+    display: flex;
+    background-color: #E3E6F3;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    z-index: 1000;
+    transition: box-shadow 0.3s ease-in-out;
+    border-radius: 0px 0px 20% 20%;
+}
+.navScroll{
+    box-shadow: rgb(35, 35, 35) 0px 8px 10px 1px;
+}
+.ulContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header-style{
+    padding: 0px 20px;
+    font-family: 'EB Garamond';
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #1f0a00;
+    list-style-type: none;
+    position: relative;
+}
+.whiteCart{
+    display: none;
+}
+.header_Active{
+    color: #ff7b00;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ff7b00;
+}
+.mainSection{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-bottom: 197px;
+}
+.person{
+    width: 35%;
+    margin-right: 4%;
+}
+.mainText{
+    padding: 8%;
+    margin-top: 2%;
+}
+.mainText h4{
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    letter-spacing: 2px;
+    margin-bottom: 2%;
+
+}
+.mainText h2{
+    font-size: 50px;
+    font-family: cursive;
+    letter-spacing: 2px;
+    margin: 0px;
+}
+.mainText h1{
+    font-size: 45px;
+    margin-bottom: 2%;
+    letter-spacing: 1px;
+    font-family: cursive;
+    font-weight: 600;
+    font-style: normal;
+    color: #ff7b00;
+    margin-top: 0px;
+}
+.mainText h3{
+    
+    overflow: hidden;
+    animation: textAnimation 6s infinite;
+    animation-timing-function: ease-in-out;
+    white-space: nowrap;
+}
+.ShopBtn{
+    padding: 10px 20px;
+    border: 1.5px solid #ff7b00;
+    color: #ff7b00;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 2%;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+.ShopBtn:hover{
+    background-color: #ff7b00;
+    border: 2px solid #f33d00;
+    scale: 1.1;
+    border-radius: 2px;
+    box-shadow: 4px 4px 5px 1px black;
+    color: white;
+}
+.menu-icon{
+    display: none;
+}
+#sideClose{
+    display: none;
+}
+.functionality{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 80px;
+    /* margin-top: 271px; */
+}
+.box{
+    max-width: 155px;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 5px 5px 3px black;
+    border: 2px solid black;
+    margin: 10px 0px;
+    border-radius: 8%;
+}
+.fn-box{
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 10px;
+    line-height: 1;
+    border-radius: 4px;
+    color: #f33d00;
+    font-family: cursive;
+    border: 2.5px solid #f33d00;
+    margin: 0px;
+}
+.functionality .box:nth-child(1){
+    background-color: #360c0c;
+}
+.box:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 5px 3.5px black;
+    border: none;
+    transition: transform 0.3s ease-in-out;
+}
+.functionality .box:nth-child(1):hover{
+    background-color: #821515;
+}
+.functionality .box:nth-child(2){
+    background-color: #31b8ca;
+}
+.functionality .box:nth-child(2):hover{
+    background-color: #5fdeef;
+}
+.functionality .box:nth-child(3){
+    background-color: #dfcb38;
+}
+.functionality .box:nth-child(3):hover{
+    background-color: #f0d616;
+}
+.functionality .box:nth-child(4){
+    background-color: #771a6c;
+}
+.functionality .box:nth-child(4):hover{
+    background-color: #4d0645;
+}
+.functionality .box:nth-child(5){
+    background-color: #2d2480;
+}
+.functionality .box:nth-child(5):hover{
+    background-color: #0d0746;
+}
+.functionality .box:nth-child(6){
+    background-color: #b1cf1a;
+}
+.functionality .box:nth-child(6):hover{
+    background-color: #d4ff00;
+}
+.fn-box:hover{
+    scale: 1.1;
+    box-shadow: 2px 2px 5px 2px #f33d00;
+    background-color: #f33d00;
+    color: white;
+    transition: all ease-in-out;
+}
+.fn-img{
+    width: 100%;
+    margin-bottom: 10px;
+}
+.featurePrd{
+    text-align: center;
+    padding: 40px 80px;
+}
+.featureTitle{
+    font-size: 55px;
+    color: #ff7b00;
+    margin-bottom: 10px;
+    font-family: 'EB Garamond';
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-shadow: 1px 1.5px 7px #ff7b00;
+}
+.feature-p{
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #3d3d3d;
+    font-family: cursive;
+}
+.productContainer{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+.product{
+    width: 20%;
+    min-width: 230px;
+    padding: 10px 12px;
+    border: 2px solid #ff7b00;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 4px 4px 8px 1px #ff7b00;
+    margin: 15px 0;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+    scale: 0.9;
+}
+.product:hover{
+    box-shadow: 0 0 10px 5px #ff7b00;
+    scale: 1;
+}
+.prdtImg{
+    width: 100%;
+    border-radius: 25px;
+}
+.description{
+    text-align: start;
+    padding: 10px 0;
+}
+.brand{
+    color: #474747;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: cursive;
+    letter-spacing: 1.5px;
+}
+.prdctName{
+    padding-top: 7px;
+    padding-bottom: 7px;
+    color: black;
+    font-family: cursive;
+    letter-spacing: 2px;
+    font-size: 18px;
+}
+.price{
+    padding-top: 7px;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #ff7b00;
+}
+.orangecart{
+    position: absolute;
+    right: 20px;
+    bottom: 15px;
+    border-radius: 50px;
+    background-color: #ffff;
+    border: 1.5px solid #ff6600;
+    height: 40px;
+    width: 40px;
+    line-height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.repair{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b2.jpg);
+    width: 100%;
+    height: 40vh;
+    margin: 60px 0;
+}
+.repairTitle{
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-family: cursive;
+    color: #ffff;
+    text-shadow: 1px 1.5px 10px #37e8ff;
+}
+.repairOffer{
+    margin-top: 10px;
+    font-size: 45px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    font-family: cursive;
+    color: #ffd700;
+    margin-bottom: 20px;
+    text-shadow: 0px 1px 5px #ffd700;
+}
+.repair span{
+    color: #d01eaa;
+    font-family: cursive;
+    font-size: 50px;
+    text-shadow: 0px 1px 5px #d01eaa;
+}
+.expmrBtn{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: transparent;
+    padding: 10px 20px;
+    color: white;
+    border: 3px solid #ff6600;
+    cursor: pointer;
+    border-radius: 150px;
+    letter-spacing: 2px;
+    transition: all ease-in-out 0.5s;
+}
+.expmrBtn:hover{
+    background-color: #ff6600;
+    border: 3.5px solid white;
+    color: white;
+    border-radius: 2px;
+    box-shadow: 1.5px 1.5px 4px 0.5px rgb(255, 255, 255);
+    scale: 1.1;
+}
+.sm-banner{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin: 60px 0;
+}
+.crazyDeal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b17.jpg);
+    min-width: 580px;
+    height: 55vh;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 30px;
+}
+.crazyDeal:hover .crazyBtn{
+    background-color: #ff7b00;
+    color: white;
+    border: 3px solid #ffff;
+    box-shadow: 2.5px 2.5px 8px #ffff;
+    cursor: pointer;
+    scale: 1;
+}
+.newBack{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b10.jpg);   
+}
+.dealTitle{
+    color: #ff4834;
+    text-shadow: 1px 0px 5px white;
+    font-family: cursive;
+    letter-spacing: 2px;
+    font-size: 35px;
+    font-weight: 700;
+}
+.dealtitleTwo{
+    color: #ff8000;
+    font-size: 40px;
+    font-family: monospace;
+    padding-bottom: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    text-shadow: 0.5px 1px 4px #ffff;
+}
+.descrip{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-bottom: 15px;
+    letter-spacing: 2px;
+}
+.crazyBtn{
+    color: #ff7b00;
+    font-size: 20px;
+    font-weight: bold;
+    border: 3px solid #ff7b00;
+    border-radius: 10px;
+    background-color: transparent;
+    font-family: cursive;
+    letter-spacing: 3px;
+    padding: 10px 20px;
+    transition: all ease-in-out 0.6s;
+    scale: 0.9;
+}
+.seasonal{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 80px;
+    margin: 60px 0;
+    /* flex-wrap: wrap; */
+}
+.block1{
+    display: flex;
+    flex-direction: column;
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b7.jpg);
+    justify-content: center;
+    align-items: flex-start;
+    min-width: 30%;
+    height: 45vh;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.item2{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b18.jpg);
+}
+.item3{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b4.jpg);
+}
+.seasonalTitle{
+    color: #ff5613;
+    font-weight: bold;
+    font-size: 22px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: 0.5px 1px 4px #ffff;
+}
+.seasonaDisc{
+    color: #ffff;
+    font-weight: bold;
+    font-family: cursive;
+    font-size: 20px;
+    text-shadow: 0.5px 1px 2px;
+    letter-spacing: 1px;
+}
+.newLetter{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b14.png);
+    background-repeat: no-repeat;
+    background-position: 50% 40%;
+    background-color: #173353;
+    padding: 60px;
+    margin: 60px 0;
+}
+.newletterText{
+    font-size: 35px;
+    font-weight: 700;
+    font-family: cursive;
+    letter-spacing: 2px;
+    color: #e6e6e6;
+    margin-bottom: 20px;
+}
+.newP{
+    font-size: 20px;
+    font-weight: 600;
+    color: #c1c1c1;
+    letter-spacing: 2px;
+}
+.newP span{
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffbf00;
+    text-shadow: 0.5px 1px 3px #ffcc33;
+    font-family: monospace;
+}
+.signContainer{
+    display: flex;
+    width: 35%;
+    /* width: 100%; */
+}
+.signInput{
+    height: 50px;
+    padding: 0 25px;
+    font-size: 18px;
+    text-transform: capitalize;
+    font-family: cursive;
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    outline: none;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.signBtn{
+    background-color: #17757b;
+    padding: 10px 30px;
+    font-size: 20px;
+    color: white;
+    font-family: cursive;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    transition: all ease-in-out 0.4s;
+}
+.footerContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 40px 80px;
+    flex-wrap: wrap;
+}
+.footerCol{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    font-family: 'EB Garamond';
+}
+.footer-cara-logo{
+    margin-bottom: 30px;
+}
+.footer-section-title{
+    font-size: 20px;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+.footer-section-text{
+    font-size: 18px;
+    margin: 0 0 15px 0;
+}
+.follow{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.icon-footer{
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+    color: #282828;
+    font-size: 20px;
+    padding-right: 10px;
+    transition: all ease-in-out;
+}
+.footer-apps{
+    border: 1.5px solid #ff7b00;
+    border-radius: 12px;
+    transition: border-radius 0.3s ease-in-out;
+}
+.footer-app-layout{
+    margin: 15px 0 35px 0;
+}
+.footer-copyright{
+    margin-top: 2%;
+    font-weight: bold;
+    font-family: cursive;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    margin: 0 0 15px 0;
+}
+.sectionShop{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b1.jpg);
+    width: 100%;
+    height: 40vh;
+    padding: 15px;
+    background-size: cover;
+    display: flex;
+    background-repeat: no-repeat;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    color: white;
+    text-align: center;
+    box-sizing: border-box;
+}
+#blogImg{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b19.jpg);
+}
+.shope-header-title{
+    font-size: 45px;
+    font-family: "EB Garamond";
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+.shop-rainbow-container{
+    letter-spacing: 4px;
+}
+.blogSection{
+    padding: 150px 150px 0 150px;
+    display: none;
+}
+.blog_box{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 90px;
+    position: relative;
+}
+.blog_img{
+    width: 50%;
+    margin-right: 40px;
+}
+.blog_img img{
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.blog_details{
+    
+    width: 50%;
+    font-family: "EB Garamond";
+    letter-spacing: 2px;
+}
+.blog-title{
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+.blog-p{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.blog-details-end{
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    position: relative;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all ease-in-out 0.4s;
+}
+.line{
+    width: 65px;
+    height: 2.5px;
+    background: black;
+    position: absolute;
+    top: 11.5px;
+    right: -70px;
+    transition: all ease-in-out 0.4s;
+}
+.blog_code{
+    position: absolute;
+    top: -55px;
+    left: 0px;
+    font-size: 60px;
+    font-family: cursive;
+    font-weight: bold;
+    color: #ff7b00d6;
+    z-index: -111;
+}
+#aboutImg{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/About/banner.png);
+}
+.aboutHead{
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    padding: 40px 80px;
+    display: none;
+}
+.about-head-img{
+    width: 50%;
+    border-radius: 10px;
+    box-shadow: 1px 2px 5px 1px #ff7b00;
+    padding: 20px;
+    transition: all ease-in-out 0.4s;
+}
+.about-head-description{
+    padding-left: 60px;
+    font-family: 'EB Garamond';
+}
+.about-discription-title{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.about-discription-text{
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+.about-doted-text{
+    letter-spacing: 3px;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-decoration: underline dotted;
+}
+.about-App{
+    display: none;
+    text-align: center;
+    padding: 40px 80px;
+}
+.about-App h1{
+    font-size: 40px;
+    font-family: "EB Garamond";
+}
+.about-App h1 a{
+    font-size: 60px;
+    cursor: pointer;
+    color: #ff8000;
+    transition: all ease-in-out;
+}
+.about-App video{
+    width: 65%;
+    height: 60%;
+    border-radius: 50px;
+    margin-top: 30px;
+}
+#contactImg{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b55.jpg);
+    background-position: 0% 30%;
+}
+.getinTouch{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    padding: 40px 80px;
+}
+.contact-details{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    font-family: "EB Garamond";
+}
+.get-in-touch{
+    font-size: 45px;
+    font-weight: bold;
+    text-shadow: 1px 1.5px 3px #000;
+}
+.contact-wish{
+    font-size: 30px;
+}
+.contact-headoffice{
+    font-size: 25px;
+}
+.contact-item-container{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: -25px;
+}
+.contact-item{
+    list-style: none;
+    display: flex;
+    font-size: 20px;
+    align-items: center;
+    flex-direction: row;
+    gap: 15px;
+}
+.contact-item-img{
+    transition: all ease-in-out 0.4s;
+    font-size: 25px;
+}
+
+@keyframes textAnimation {
+    0%{
+        width: 0%;
+        color: rgb(49, 61, 46);
+    }
+    100%{
+        width: 50%;
+        color: rgb(47, 144, 9);
+    }
+}
+@media (max-width: 1024px){
+    .newLetter{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 789px) {
+.ulContainer{
+    display: none;
+}
+.menu-icon{
+    display: block;
+    background-color: transparent;
+}
+.mainSection{
+    display: flex;
+    flex-direction: column;
+}
+.blackCart{
+    display: none;
+}
+.whiteCart{
+    display: block;
+}
+.header-style{
+    color: #E3E6F3;
+}
+.header_Active{
+    color: #1f0a00;
+    border-bottom: 2px solid #1f0a00;
+}
+.person{
+    margin-top: -130px;
+    margin-left: 200px;
+    width: 55vh;
+    height: 60vh;
+}
+.mainText{
+    /* width: 100%; */
+    padding: 18% 0% 0% 3.5%;
+    margin-top: 2%;
+}
+.mainText h4{
+    margin-bottom: 10px;
+}
+.mainText h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.mainText h1{
+    /* font-size: 65px; */
+    margin-bottom: 10px;
+}
+.sideNav{
+    right: 0;
+    margin-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    position: fixed;
+    top: 0;
+    gap: 35px;
+    border-radius: 80px 0px 0px 80px;
+    padding: 40px 0 0 40px;
+    height: 100vh;
+    /* width: 300px; */
+    width: 260px;
+    background-color: #c4792d;
+    box-shadow: -2px 2px 13px black;
+    transition: all ease-in-out 0.5s;
+    list-style-type: none;
+}
+#sideClose{
+    display: block;
+}
+.sideItem{
+    list-style-type: none;
+    padding: 0px 20px;
+}
+.sideClose{
+    display: inline;
+    position: absolute;
+    right: 25px;
+}
+.sideText{
+    color: #ffff;
+    text-decoration: none;
+    position: relative;
+    font-family: cursive;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    transition: all ease-in-out;
+}
+.sideActive{
+    color: #1f0a00;
+}
+.functionality{
+    gap: 50px;
+}
+.featureTitle{
+    font-size: 40px;
+}
+.feature-p{
+    font-size: 22px;
+}
+.repair{
+    background-position: 70%;
+    height: 35vh;
+}
+.repairTitle{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.repairOffer{
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+.repairOffer span{
+    font-size: 22px;
+}
+.sm-banner{
+    gap: 50px;
+}
+.crazyDeal{
+    min-width: 85%;
+}
+.signInput{
+    width: 100vw;
+    font-size: 12px;
+}
+.signBtn{
+    font-size: 15px;
+}
+.footerContainer{
+    gap: 30px;
+}
+.footer-section-text{
+    font-size: 16px;
+}
+.footer-copyright{
+    font-size: 9px;
+}
+.sectionShop{
+    background-position: 50%;
+}
+.shop-rainbow-container{
+    font-size: 25px;
+}
+.shope-header-title{
+    font-size: 45px;
+}
+.blogSection{
+    padding: 100px 50px 0 50px;
+}
+.blog_box{
+    padding-bottom: 80px;
+}
+.blog_img{
+    margin-right: 30px;
+}
+.blog_img img{
+    height: 340px;
+}
+.blog_details{
+    width: 60%;
+}
+.blog-title{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.blog-p{
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.blog-details-end{
+    font-size: 16px;
+}
+.aboutHead{
+    margin-top: 40px;
+    flex-direction: column;
+}
+.about-head-img{
+    width: 90%;
+    height: 50vh;
+    margin-bottom: 70px;
+}
+.about-head-description{
+    padding: 0px;
+}
+.about-discription-title{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.about-App video{
+    width: 100%;
+}
+#contactImg{
+    background-image: url(https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b55.jpg);
+    width: 100%;
+    height: 30vh;
+}
+.shope-header-title{
+    font-size: 35px;
+}
+.shop-rainbow-container{
+    font-size: 30px;
+}
+}
+@media (max-width: 477px){
+    .navBar{
+        padding: 10px 30px;
+    }
+.person{
+    margin-top: -15px;
+    width: 90%;
+    margin-left: 0;
+}
+.mainText h4{
+    font-size: 17px;
+}
+.mainText h2{
+    font-size: 25px;
+}
+.mainText h1{
+    font-size: 35px;
+}
+.featureTitle{
+    font-size: 16.5px;
+}
+.feature-p{
+    font-size: 12px;
+}
+.repair{
+    background-position: 10%;
+    height: 23vh;
+}
+.repairTitle{
+    font-size: 15px;
+    margin-top: 5px;
+}
+.repairOffer{
+    font-size: 12px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.repairOffer span{
+    font-size: 12px;
+}
+.sm-banner{
+    gap: 40px;
+    margin: 10px;
+}
+.crazyDeal{
+    background-position: 100%;
+    height: 40vh;
+    width: 100%;
+}
+.dealTitle{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.dealtitleTwo{
+    font-size: 25px;
+}
+.descrip{
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+.seasonal{
+    flex-direction: column;
+}
+.newletterText{
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+.newP{
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+.newP span{
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+.signContainer{
+    width: 100%;
+}
+.sectionShop{
+    background-position: 57%;
+}
+.shope-header-title{
+    font-size: 20px;
+}
+.title-h2{
+    font-size: 25px;
+}
+.blogSection{
+    padding: 100px 0px 0px 30px;
+}
+.blog_box{
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 100px;
+}
+.blog_img{
+    width: 90%;
+}
+.blog_img img{
+    width: 100%;
+}
+.blog_details{
+    width: 90%;
+}
+.blog-title{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.blog-p{
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.blog-details-end{
+    font-size: 16px;
+}
+.aboutHead{
+    margin: 0;
+    padding: 35px;
+}
+.about-head-img{
+    width: 100%;
+    height: 40vh;
+    margin-bottom: 25px;
+}
+.about-head-description{
+    padding: 0px;
+}
+.about-discription-title{
+    font-size: 30px;
+}
+.about-discription-text{
+    font-size: 15px;
+}
+.about-doted-text{
+    font-size: 13px;
+}
+.about-App h1{
+    font-size: 20px;
+    font-family: "EB Garamond";
+}
+.about-App h1 a{
+    font-size: 20px;
+}
+.about-App video{
+    width: 100%;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+}

@@ -1,0 +1,210 @@
+let navBar = document.querySelector('.navBar')
+document.addEventListener("scroll", () =>{
+    let position = document.documentElement.scrollTop
+    if(position > 0){
+        navBar.classList.add("navScroll");
+    }
+    else navBar.classList.remove('navScroll')
+})
+
+let menuIcon = document.querySelector(".menu-icon");
+let ulContainer = document.querySelector(".ulContainer");
+let sideClose = document.getElementById("sideClose")
+menuIcon.addEventListener("click", function(){
+    ulContainer.classList.add("sideNav");
+    sideClose.addEventListener("click", function(){
+        ulContainer.classList.remove("sideNav")
+    })
+})
+
+
+let shop = document.getElementById("shop");
+let mainSection = document.querySelector(".mainSection");
+let functionality = document.querySelector(".functionality");
+let featureTitle = document.querySelectorAll(".featureTitle");
+let featurePrd = document.querySelectorAll(".featurePrd");
+let featureP = document.querySelectorAll(".feature-p");
+let repair = document.querySelector(".repair");
+let smBanner = document.querySelector(".sm-banner");
+let seasonal = document.querySelector(".seasonal");
+
+let home = document.getElementById("home")
+
+let main = document.getElementById("main")
+let HeaderStyle = document.querySelectorAll(".header-style")
+let blogSection = document.querySelector(".blogSection");
+
+let aboutHead = document.querySelector(".aboutHead");
+let aboutApp = document.querySelector(".about-App");
+HeaderStyle.forEach(header => {
+    header.addEventListener("click", () => {
+        HeaderStyle.forEach(item => item.classList.remove("header_Active"))
+        header.classList.add("header_Active")
+        window.scrollTo(0,0)
+        if(header.id === "shop"){
+            let shopSection = document.querySelector(".sectionShop");
+            if (shopSection) {
+              shopSection.remove();
+            }
+            shopSection = document.createElement("section");
+            shopSection.className = "sectionShop";
+            shopSection.innerHTML = `
+                <h2 class="shope-header-title"># Super Offers Trends Deals</h2>
+                <p class="shope-header-title shop-rainbow-container">
+                    <span style="color: rgb(255, 0, 0)">S</span><span style="color: rgb(255, 128, 0)">a</span><span style="color: rgb(255, 191, 0)">v</span><span style="color: rgb(128, 191, 0)">e</span>
+                    <span style="color: rgb(0, 255, 255)">M</span><span style="color: rgb(0, 128, 255)">o</span><span style="color: rgb(128, 0, 255)">r</span><span style="color: rgb(255, 191, 255)">e</span>
+                    <span style="color: rgb(255, 128, 0)">W</span><span style="color: rgb(255, 191, 0)">i</span><span style="color: rgb(128, 255, 0)">t</span><span style="color: rgb(0, 255, 64)">h</span>
+                    <span style="color: rgb(0, 128, 255)">C</span><span style="color: rgb(128, 0, 255)">o</span><span style="color: rgb(255, 0, 255);">u</span><span style="color: rgb(255, 0, 0);">p</span><span style="color: rgb(255, 128, 0);">o</span><span style="color: rgb(255, 191, 0);">n</span><span style="color: rgb(128, 255, 0);">s</span>
+                    <span style="color: rgb(0, 255, 255);">a</span><span style="color: rgb(0, 128, 255);">n</span><span style="color: rgb(128, 0, 255);">d</span>
+                    <span style="color: rgb(255, 0, 0);">U</span><span style="color: rgb(255, 128, 0);">p</span>
+                    <span style="color: rgb(128, 255, 0);">T</span><span style="color: rgb(0, 255, 64);">o</span>
+                    <span style="color: rgb(0, 128, 255);">4</span><span style="color: rgb(128, 0, 255);">5</span><span style="color: rgb(255, 0, 255);">%</span>
+                    <span style="color: rgb(255, 128, 0);">o</span><span style="color: rgb(255, 191, 0);">f</span><span style="color: rgb(128, 255, 0);">f</span><span style="color: rgb(0, 255, 64);">.</span><span style="color: rgb(0, 255, 255);">.</span><span style="color: rgb(0, 128, 255);">!</span>
+                </p>
+            `;
+            
+            main.prepend(shopSection);
+            mainSection.style.display = "none";
+            functionality.style.display = "none";
+            featurePrd.forEach((item) => (item.style.display = ""));
+            featureTitle.forEach((item) => (item.style.display = "none"));
+            featureP.forEach((item) => (item.style.display = "none"));
+            repair.style.display = "none";
+            smBanner.style.display = "none";
+            seasonal.style.display = "none";
+            //end of home
+            blogSection.style.display = "none"
+            aboutHead.style.display = "none"
+            aboutApp.style.display = "none"
+        }
+        else if(header.id === "blog"){
+            let shopSection = document.querySelector(".sectionShop");
+            if (shopSection) {
+              shopSection.remove();
+            }
+
+            shopSection = document.createElement("section");
+            shopSection.className = "sectionShop";
+            shopSection.id = "blogImg" 
+            shopSection.innerHTML = `
+                <h2 class="shope-header-title title-h2">#Read More Blog About Cara</h2>
+                <p class="shope-header-title shop-rainbow-container">
+                    <span style="color: rgb(0, 15, 255);">R</span><span style="color: rgb(0, 255, 136);">e</span><span style="color: rgb(255, 255, 0);">a</span><span style="color: rgb(255, 165, 0);">d</span>
+                    <span style="color: rgb(0, 15, 255);">a</span><span style="color: rgb(0, 255, 136);">l</span><span style="color: rgb(255, 255, 0);">l</span>
+                    <span style="color: rgb(165, 42, 42);">c</span><span style="color: rgb(0, 15, 255);">a</span><span style="color: rgb(0, 255, 136);">s</span><span style="color: rgb(255, 255, 0);">e</span>
+                    <span style="color: rgb(165, 42, 42);">s</span><span style="color: rgb(0, 15, 255);">t</span><span style="color: rgb(0, 255, 136);">u</span><span style="color: rgb(255, 255, 0);">d</span><span style="color: rgb(255, 165, 0);">i</span><span style="color: rgb(165, 42, 42);">e</span><span style="color: rgb(0, 15, 255);">s</span>
+                    <span style="color: rgb(255, 255, 0);">b</span><span style="color: rgb(255, 165, 0);">l</span><span style="color: rgb(165, 42, 42);">o</span><span style="color: rgb(0, 15, 255);">g</span>
+                    <span style="color: rgb(255, 255, 0);">a</span><span style="color: rgb(255, 165, 0);">b</span><span style="color: rgb(165, 42, 42);">o</span><span style="color: rgb(0, 15, 255);">u</span><span style="color: rgb(0, 255, 136);">t</span>
+                    <span style="color: rgb(255, 165, 0);">o</span><span style="color: rgb(165, 42, 42);">u</span><span style="color: rgb(0, 15, 255);">r</span>
+                    <span style="color: rgb(255, 255, 0);">p</span><span style="color: rgb(255, 165, 0);">r</span><span style="color: rgb(165, 42, 42);">o</span><span style="color: rgb(0, 15, 255);">d</span><span style="color: rgb(0, 255, 136);">u</span><span style="color: rgb(255, 255, 0);">c</span><span style="color: rgb(255, 165, 0);">t</span><span style="color: rgb(165, 42, 42);">s</span>
+                </p>
+            `;
+            main.prepend(shopSection);
+            blogSection.style.display = "block"
+            mainSection.style.display = "none";
+            functionality.style.display = "none";
+            featurePrd.forEach(item => item.style.display="none")
+            repair.style.display = "none";
+            smBanner.style.display = "none";
+            seasonal.style.display = "none";
+            aboutHead.style.display = "none";
+            aboutApp.style.display = "none";
+        }
+        else if(header.id === "about"){
+            let shopSection = document.querySelector(".sectionShop");
+            if (shopSection) {
+              shopSection.remove();
+            }
+
+            shopSection = document.createElement("section");
+            shopSection.className = "sectionShop";
+            shopSection.id = "aboutImg";
+            shopSection.innerHTML = `
+                <h2 class="shope-header-title title-h2">#About Cara</h2>
+                <p class="shope-header-title shop-rainbow-container">
+                    <span style="color: rgb(0, 15, 255);">C</span><span style="color: rgb(0, 255, 136);">h</span><span style="color: rgb(255, 255, 0);">e</span><span style="color: rgb(255, 165, 0);">c</span><span style="color: rgb(0, 15, 255);">k</span>
+                    <span style="color: rgb(255, 255, 0);">I</span><span style="color: rgb(255, 165, 0);">f</span>
+                    <span style="color: rgb(0, 255, 136);">I</span><span style="color: rgb(255, 255, 0);">s</span><span style="color: rgb(255, 165, 0);">s</span><span style="color: rgb(0, 15, 255);">u</span><span style="color: rgb(0, 255, 136);">e</span><span style="color: rgb(255, 255, 0);">d</span>
+                    <span style="color: rgb(0, 15, 255);">A</span><span style="color: rgb(0, 255, 136);">b</span><span style="color: rgb(255, 255, 0);">o</span><span style="color: rgb(255, 165, 0);">u</span><span style="color: rgb(0, 15, 255);">t</span>
+                    <span style="color: rgb(255, 255, 0);">C</span><span style="color: rgb(255, 165, 0);">a</span><span style="color: rgb(0, 15, 255);">r</span><span style="color: rgb(0, 255, 136);">a</span>
+                    <span style="color: rgb(255, 165, 0);">&amp;</span>
+                    <span style="color: rgb(0, 255, 136);">R</span><span style="color: rgb(255, 255, 0);">e</span><span style="color: rgb(255, 165, 0);">s</span><span style="color: rgb(0, 15, 255);">o</span><span style="color: rgb(0, 255, 136);">l</span><span style="color: rgb(255, 255, 0);">v</span><span style="color: rgb(255, 165, 0);">e</span>
+                </p>
+            `;
+            main.prepend(shopSection);
+            blogSection.style.display = "none"
+            functionality.style.display = ""
+            mainSection.style.display = "none"
+            aboutHead.style.display = "flex"
+            aboutApp.style.display = "block"
+            featurePrd.forEach(item => item.style.display = "none")
+            repair.style.display = "none"
+            smBanner.style.display = "none"
+            seasonal.style.display = "none"
+            blogSection.style.display = "none"
+        }
+        else if(header.id === "contact"){
+            let shopSection = document.querySelector(".sectionShop");
+            if (shopSection) {
+              shopSection.remove();
+            }
+
+            shopSection = document.createElement("section");
+            shopSection.className = "sectionShop";
+            shopSection.id = "contactImg";
+            shopSection.innerHTML = `
+                <h2 class="shope-header-title contact-h2">#Contact Cara Feel To Free</h2>
+                <p class="shope-header-title shop-rainbow-container">
+                    <span style="color: rgb(0, 255, 255);">A</span><span style="color: rgb(0, 255, 0);">s</span><span style="color: rgb(255, 105, 180);">k</span>
+                    <span style="color: rgb(0, 255, 255);">Y</span><span style="color: rgb(0, 255, 0);">o</span><span style="color: rgb(255, 105, 180);">u</span><span style="color: rgb(127, 255, 212);">r</span>
+                    <span style="color: rgb(0, 255, 0);">A</span><span style="color: rgb(255, 105, 180);">n</span><span style="color: rgb(127, 255, 212);">y</span>
+                    <span style="color: rgb(0, 255, 0);">Q</span><span style="color: rgb(255, 105, 180);">u</span><span style="color: rgb(127, 255, 212);">e</span><span style="color: rgb(0, 255, 255);">r</span><span style="color: rgb(0, 255, 0);">y</span>
+                    <span style="color: rgb(127, 255, 212);">C</span><span style="color: rgb(0, 255, 255);">o</span><span style="color: rgb(0, 255, 0);">n</span><span style="color: rgb(255, 105, 180);">t</span><span style="color: rgb(127, 255, 212);">a</span><span style="color: rgb(0, 255, 255);">c</span><span style="color: rgb(0, 255, 0);">t</span>
+                    <span style="color: rgb(127, 255, 212);">C</span><span style="color: rgb(0, 255, 255);">a</span><span style="color: rgb(0, 255, 0);">r</span><span style="color: rgb(255, 105, 180);">a</span>
+                </p>
+            `;
+            main.prepend(shopSection);
+            mainSection.style.display = "none"
+            aboutHead.style.display = "none"
+            aboutApp.style.display = "none"
+            functionality.style.display = "none"
+            featurePrd.forEach((item) => (item.style.display = "none"));
+            repair.style.display = "none"
+            smBanner.style.display = "none"
+            seasonal.style.display = "none"
+            blogSection.style.display = "none"
+
+        }
+        else if(header.id === "home"){
+            mainSection.style.display = "";
+            functionality.style.display = "";
+            featureTitle.forEach((item) => (item.style.display = ""));
+            featureP.forEach((item) => (item.style.display = ""));
+            smBanner.style.display = "";
+            seasonal.style.display = "";
+            const shopSection = document.querySelector(".sectionShop")
+            if(shopSection){
+                shopSection.remove()
+            }
+            blogSection.style.display = "none"
+            featurePrd.forEach((item) => (item.style.display = ""));
+            repair.style.display = ""
+            aboutHead.style.display = "none"
+            aboutApp.style.display = "none"
+        }
+    })
+})
+
+
+
+
+// shop.addEventListener("click", function(){
+//     mainSection.style.display="none"
+//     functionality.style.display="none"
+//     featureTitle.forEach(item => item.style.display = "none")
+//     featureP.forEach(item => item.style.display = "none")
+//     repair.style.display = "none"
+//     smBanner.style.display = "none"
+//     seasonal.style.display = "none"
+// })
+
