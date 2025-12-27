@@ -740,12 +740,13 @@ header{
     background-position: 0% 30%;
 }
 .getinTouch{
-    width: 100%;
+    /* width: 100%; */
     display: flex;
     align-items: center;
     justify-content: space-between;
     height: 100%;
     padding: 40px 80px;
+    display: none;
 }
 .contact-details{
     width: 40%;
@@ -784,6 +785,223 @@ header{
     transition: all ease-in-out 0.4s;
     font-size: 25px;
 }
+.map{
+    border-radius: 15px;
+    box-shadow: 0 0 20px 5px #ff7b00;
+}
+.formSection{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    padding: 80px;
+    border: 2px solid #ff7b00;
+    display: none;
+}
+.formDetails{
+    width: 65%;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    font-family: "EB Garamond";
+    align-items: flex-start;
+}
+.formTitleOne{
+    font-size: 45px;
+    font-weight: bold;
+    text-shadow: 1px 1.5px 3px #000;
+}
+.formTitleTwo{
+    font-size: 30px;
+}
+.formDetails input, .formDetails textarea{
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border: 2px solid #ff7b00;
+}
+.Employees{
+    margin-top: 15%;
+}
+.employeeContainer{
+    padding-bottom: 25px;
+    display: flex;
+    align-items: flex-start;
+}
+.employeeImg{
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+.employeeDetails{
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 13px;
+    line-height: 20px;
+}
+.employeeDetails span{
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}
+#cartImg{
+    background-image: url("https://cara-ecommerce-website-eosin.vercel.app/Image/Banner/b99.jpg");
+    background-position: 0% 40%;
+    background-repeat: no-repeat;
+}
+.additemSection{
+    padding: 40px 80px;
+    display: none;
+}
+.additemTitle{
+    margin-bottom: 20px;
+    font-family: cursive;
+    color: #ff0000;
+    text-shadow: 1px 2px 4px #ff1900;
+}
+.cartTable{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    white-space: nowrap;
+    font-family: "EB Garamond";
+}
+.cartTable thead{
+    border: 2px solid #ff7b00;
+    border-left: none;
+    border-right: none;
+}
+.cartTable thead tr td{
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 20px;
+    padding: 18px 0;
+}
+.cartTable thead tr td:nth-child(1){
+    width: 100px;
+    text-align: center;
+}
+.cartTable thead tr td:nth-child(2), .cartTable thead tr td:nth-child(4), .cartTable thead tr td:nth-child(5), .cartTable thead tr td:nth-child(6){
+    width: 150px;
+    text-align: center;
+}
+.cartTable thead tr td:nth-child(3){
+    width: 250px;
+    text-align: center;
+}
+.cartBillSection{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 80px;
+    display: none;
+}
+.coupon{
+    width: 50%;
+    margin-bottom: 30px;
+    font-family: "EB Garamond";
+}
+.coupon h3{
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+.couponInp{
+    padding: 15px 25px;
+    outline: none;
+    width: 60%;
+    margin-right: 15px;
+    border: 2px solid #ff7b00;
+}
+.billContainer{
+    width: 50%;
+    font-family: "EB Garamond";
+    margin-bottom: 30px;
+    border: 3px solid #ff7b00;
+    padding: 30px;
+}
+.billContainer h3{
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+.billTable{
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.billTable tbody tr td{
+    width: 50%;
+    border: 1.5px solid #ff7b00;
+    padding: 10px;
+    font-size: 20px;
+}
+.shoping-item-section{
+    display: flex;
+    margin-top: 20px;
+    font-family: 'EB Garamond';
+    padding: 40px 80px;
+    display: none;
+}
+.shopping-item{
+    width: 80%;
+    margin-right: 50px;
+}
+.shopping-item img{
+    width: 100%;
+}
+.shoppin-small-item{
+    display: flex;
+    justify-content: space-between;
+}
+.shopping-small-item-container{
+    flex-basis: 24%;
+    cursor: pointer;
+}
+.shopping-item-details{
+    width: 100%;
+    padding: 0px 20px 0px 40px;
+}
+.shopping-item-brand{
+    font-size: 25px;
+}
+.shoping-item-name{
+    padding: 10px 0px 20px 0px;
+    font-size: 30px;
+}
+.shopping-item-price{
+    font-size: 26px;
+}
+.select-size{
+    padding: 10px 10px;
+    margin: 15px 0px;
+    outline: none;
+    border-radius: 5px;
+    border: 1.5px solid #ff7b00;
+    display: block;
+}
+.shopping-item-quantity{
+    width: 50px;
+    height: 47px;
+    padding-left: 10px;
+    border-radius: 5px;
+    border: 1.5px solid #ff7b00;
+    outline: none;
+    margin-right: 10px;
+}
+.shopping-item-description{
+    font-size: 18px;
+    color: #353535;
+    font-weight: bold;
+    font-family: 'EB Garamond';
+}
+.shopping-item-title{
+    padding: 10px 0px 20px 0px;
+    font-size: 30px;
+}
+.Shopping-feature-product{
+    text-align: center;
+    padding: 40px 80px;
+    display: none;
+}
 
 @keyframes textAnimation {
     0%{
@@ -798,6 +1016,9 @@ header{
 @media (max-width: 1024px){
     .newLetter{
         flex-direction: column;
+    }
+    .formSection{
+        padding: 25px;
     }
 }
 
@@ -1004,6 +1225,86 @@ header{
 .shop-rainbow-container{
     font-size: 30px;
 }
+.getinTouch{
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.contact-details{
+    width: 100%;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+.get-in-touch{
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 1px 1.5px 3px #000;
+}
+.contact-wish{
+    font-size: 30px;
+}
+.contact-headoffice{
+    font-size: 25px;
+}
+.contact-item-container{
+    margin-top: -15px;
+}
+.formSection{
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 80px;
+}
+.formDetails{
+    width: 100%;
+    gap: 10px;
+}
+.formTitleOne{
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 1px 1.5px 3px #000;
+}
+.Employees{
+    margin-top: 5%;
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+.employeeContainer{
+    padding-bottom: 0px;
+    flex-direction: column;
+}
+.employeeImg{
+    margin-right: 0px;
+    margin-bottom: 20px;
+}
+.employeeDetails{
+    margin-bottom: 0px;
+    font-size: 10px;
+    line-height: 20px;
+}
+.employeeDetails span{
+    font-size: 15px;
+}
+.additemSection{
+    overflow-x: scroll;
+}
+.cartBillSection{
+    flex-direction: column;
+}
+.coupon{
+    width: 100%;
+}
+.billContainer{
+    width: 90%;
+}
+.billTable tbody tr td{
+    width: 100%;
+    border: 1.5px solid #ff7b00;
+    padding: 10px;
+    font-size: 20px;
+}
+
 }
 @media (max-width: 477px){
     .navBar{
@@ -1152,6 +1453,101 @@ header{
     width: 100%;
     border-radius: 20px;
     margin-top: 20px;
+}
+.getinTouch{
+    align-items: flex-start;
+    padding: 25px;
+}
+.contact-details{
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+.get-in-touch{
+    font-size: 30px;
+}
+.contact-wish{
+    font-size: 15px;
+}
+.contact-headoffice{
+    font-size: 20px;
+}
+.contact-item-container{
+    margin-top: -5px;
+}
+.contact-item{
+    font-size: 15px;
+    align-items: center;
+    gap: 15px;
+}
+.contact-item-img{
+    font-size: 15px;
+}
+.map{
+    border-radius: 5px;
+    width: 110%;
+    margin-left: -5px;
+    height: 40vh;
+}
+.formSection{
+    margin: 20px;
+    padding: 20px;
+}
+.formDetails{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.formTitleOne{
+    font-size: 30px;
+}
+.formTitleTwo{
+    font-size: 15px;
+}
+.formDetails input, .formDetails textarea{
+    width: 90%;
+    margin-bottom: 0px;
+}
+.Employees{
+    align-items: center;
+    flex-direction: column;
+}
+.employeeContainer{
+    padding-bottom: 0px;
+    align-items: center;
+    margin-bottom: -0px;
+}
+.employeeImg{
+    margin-right: 0px;
+    margin-bottom: 20px;
+}
+.employeeDetails{
+    font-size: 13px;
+    text-align: center;
+}
+.employeeDetails span{
+    font-size: 18px;
+    font-weight: bold;
+    color: #1f0a00;
+}
+#cartImg{
+    background-position: 80% 10%;
+    height: 25vh;
+}
+.additemTitle{
+    font-size: 10px;
+}
+.cartBillSection{
+    padding: 20px;
+    margin: 20px;
+}
+.couponInp{
+    width: 85%;
+}
+.billContainer{
+    width: 80%;
+    padding: 20px;
 }
 
 }

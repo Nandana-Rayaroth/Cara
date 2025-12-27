@@ -17,7 +17,7 @@ menuIcon.addEventListener("click", function(){
     })
 })
 
-
+let shoppingItemSection = document.querySelector(".shoping-item-section");
 let shop = document.getElementById("shop");
 let mainSection = document.querySelector(".mainSection");
 let functionality = document.querySelector(".functionality");
@@ -27,6 +27,7 @@ let featureP = document.querySelectorAll(".feature-p");
 let repair = document.querySelector(".repair");
 let smBanner = document.querySelector(".sm-banner");
 let seasonal = document.querySelector(".seasonal");
+let newLetter = document.querySelector(".newLetter");
 
 let home = document.getElementById("home")
 
@@ -36,6 +37,13 @@ let blogSection = document.querySelector(".blogSection");
 
 let aboutHead = document.querySelector(".aboutHead");
 let aboutApp = document.querySelector(".about-App");
+
+let getinTouch = document.querySelector(".getinTouch");
+let formSection = document.querySelector(".formSection");
+let ShoppingFeaturePrd = document.querySelector(".Shopping-feature-product");
+
+let additemSection = document.querySelector(".additemSection");
+let cartBillSection = document.querySelector(".cartBillSection");
 HeaderStyle.forEach(header => {
     header.addEventListener("click", () => {
         HeaderStyle.forEach(item => item.classList.remove("header_Active"))
@@ -76,6 +84,14 @@ HeaderStyle.forEach(header => {
             blogSection.style.display = "none"
             aboutHead.style.display = "none"
             aboutApp.style.display = "none"
+            getinTouch.style.display = "none"
+            formSection.style.display = "none"
+            newLetter.style.display = ""
+            additemSection.style.display = "none";
+            cartBillSection.style.display = "none";
+            shoppingItemSection.style.display = "none";
+            ShoppingFeaturePrd.style.display = "none"
+
         }
         else if(header.id === "blog"){
             let shopSection = document.querySelector(".sectionShop");
@@ -109,6 +125,13 @@ HeaderStyle.forEach(header => {
             seasonal.style.display = "none";
             aboutHead.style.display = "none";
             aboutApp.style.display = "none";
+            getinTouch.style.display = "none"
+            formSection.style.display = "none"
+            newLetter.style.display = ""
+            additemSection.style.display = "none"
+            cartBillSection.style.display = "none";
+            shoppingItemSection.style.display = "none"
+            ShoppingFeaturePrd.style.display = "none"
         }
         else if(header.id === "about"){
             let shopSection = document.querySelector(".sectionShop");
@@ -142,6 +165,13 @@ HeaderStyle.forEach(header => {
             smBanner.style.display = "none"
             seasonal.style.display = "none"
             blogSection.style.display = "none"
+            getinTouch.style.display = "none"
+            formSection.style.display = "none"
+            newLetter.style.display = ""
+            additemSection.style.display = "none";
+            cartBillSection.style.display = "none";
+            shoppingItemSection.style.display = "none"
+            ShoppingFeaturePrd.style.display = "none";
         }
         else if(header.id === "contact"){
             let shopSection = document.querySelector(".sectionShop");
@@ -173,7 +203,51 @@ HeaderStyle.forEach(header => {
             smBanner.style.display = "none"
             seasonal.style.display = "none"
             blogSection.style.display = "none"
+            getinTouch.style.display = "flex"
+            formSection.style.display = "flex"
+            newLetter.style.display = ""
+            additemSection.style.display = "none";
+            cartBillSection.style.display = "none";
+            shoppingItemSection.style.display = "none"
+            ShoppingFeaturePrd.style.display = "none";
+        }
+        else if(header.id === "cart"){
+            let shopSection = document.querySelector(".sectionShop");
+            if (shopSection) {
+              shopSection.remove();
+            }
 
+            shopSection = document.createElement("section");
+            shopSection.className = "sectionShop";
+            shopSection.id = "cartImg";
+            shopSection.innerHTML = `
+                <h2 class="shope-header-title contact-h2">#Cara Cart Products Here</h2>
+                <p class="shope-header-title shop-rainbow-container">
+                    <span style="color: rgb(7, 108, 0);">B</span><span style="color: rgb(0, 65, 75);">u</span><span style="color: rgb(0, 3, 75);">y</span>
+                    <span style="color: rgb(213, 0, 158);">O</span><span style="color: rgb(7, 108, 0);">f</span><span style="color: rgb(0, 65, 75);">f</span><span style="color: rgb(0, 3, 75);">e</span><span style="color: rgb(255, 218, 32);">r</span><span style="color: rgb(213, 0, 158);">s</span>
+                    <span style="color: rgb(0, 65, 75);">P</span><span style="color: rgb(0, 3, 75);">r</span><span style="color: rgb(255, 218, 32);">o</span><span style="color: rgb(213, 0, 158);">d</span><span style="color: rgb(7, 108, 0);">u</span><span style="color: rgb(0, 65, 75);">c</span><span style="color: rgb(0, 3, 75);">t</span><span style="color: rgb(255, 218, 32);">s</span>
+                    <span style="color: rgb(7, 108, 0);">F</span><span style="color: rgb(0, 65, 75);">r</span><span style="color: rgb(0, 3, 75);">o</span><span style="color: rgb(255, 218, 32);">m</span>
+                    <span style="color: rgb(7, 108, 0);">C</span><span style="color: rgb(0, 65, 75);">a</span><span style="color: rgb(0, 3, 75);">r</span><span style="color: rgb(255, 218, 32);">a</span>
+                    <span style="color: rgb(7, 108, 0);">C</span><span style="color: rgb(0, 65, 75);">a</span><span style="color: rgb(0, 3, 75);">r</span><span style="color: rgb(255, 218, 32);">t</span>
+                </p>
+            `;
+            main.prepend(shopSection);
+            mainSection.style.display = "none";
+            aboutHead.style.display = "none";
+            aboutApp.style.display = "none";
+            functionality.style.display = "none";
+            featurePrd.forEach((item) => (item.style.display = "none"));
+            repair.style.display = "none";
+            smBanner.style.display = "none";
+            seasonal.style.display = "none";
+            blogSection.style.display = "none";
+            getinTouch.style.display = "none";
+            formSection.style.display = "none";
+            newLetter.style.display = "none"
+            additemSection.style.display = "block"
+            cartBillSection.style.display = "flex"
+            shoppingItemSection.style.display = "none"
+            ShoppingFeaturePrd.style.display = "none";
         }
         else if(header.id === "home"){
             mainSection.style.display = "";
@@ -191,20 +265,74 @@ HeaderStyle.forEach(header => {
             repair.style.display = ""
             aboutHead.style.display = "none"
             aboutApp.style.display = "none"
+            getinTouch.style.display = "none"
+            formSection.style.display = "none"
+            additemSection.style.display = "none";
+            cartBillSection.style.display = "none";
+            shoppingItemSection.style.display = "none"
+            ShoppingFeaturePrd.style.display = "none";
         }
     })
 })
+let tbody = document.querySelector(".tbody");
+let products = document.querySelectorAll(".product");
+products.forEach((product, index) => {
+    let orangeCart  = product.querySelector(".orangecart")
+    if(orangeCart){
+        orangeCart.addEventListener("click", (e) => {
+            e.stopPropagation()
+            tbody.innerHTML += `
+                <tr>
+                    <td> </td>
+                </tr>
+            `
 
+            console.log("product added to cart")
+        })
+    }
+  product.addEventListener("click", function () {
+    window.scrollTo(0, 0);
+        HeaderStyle.forEach((item) => {
+          item.classList.remove("header_Active");
+          if (item.id === "shop") item.classList.add("header_Active");
+        });
+    let brand = product.querySelector(".brand").innerText;
+    let name = product.querySelector(".prdctName").innerText;
+    let price = product.querySelector(".price").innerText;
+    let productImgSrc = product.querySelector(".prdtImg").src;
+    let r1 = document.getElementById("r1")
+    let r2 = document.getElementById("r2")
+    let r3 = document.getElementById("r3")
+    let r4 = document.getElementById("r4")
+    let producImages = document.querySelectorAll(".prdtImg");
+    let random1 = Math.floor(Math.random() * producImages.length)
+    let random2 = Math.floor(Math.random() * producImages.length);
+    let random3 = Math.floor(Math.random() * producImages.length);
+    let random4 = Math.floor(Math.random() * producImages.length);
+    console.log(brand, name, price, productImgSrc, index, producImages.length, random1);
 
+    r1.src = `${producImages[random1].src}`
+    r2.src = `${producImages[random2].src}`
+    r3.src = `${producImages[random3].src}`
+    r4.src = `${producImages[random4].src}`
+    let ItemBrand = document.querySelector(".shopping-item-brand");
+    let shoppingItemImg = document.querySelector(".shopping-item-img");
+    let shoppingItemName = document.querySelector(".shoping-item-name");
+    let shoppingItemPrice = document.querySelector(".shopping-item-price");
+    ItemBrand.textContent = `Home/${brand}`
+    shoppingItemImg.src = `${productImgSrc}`
+    shoppingItemName.textContent = `${name}`
+    shoppingItemPrice.textContent = `${price}`
+    mainSection.style.display = "none"
+    functionality.style.display = "none"
+    featurePrd.forEach((item) => (item.style.display = "none"));
+    repair.style.display = "none"
+    smBanner.style.display = "none"
+    seasonal.style.display = "none"
+    shoppingItemSection.style.display = "flex"
+    ShoppingFeaturePrd.style.display = "block";
+    let shopSection = document.querySelector(".sectionShop");
+    if(shopSection) shopSection.style.display = "none";
 
-
-// shop.addEventListener("click", function(){
-//     mainSection.style.display="none"
-//     functionality.style.display="none"
-//     featureTitle.forEach(item => item.style.display = "none")
-//     featureP.forEach(item => item.style.display = "none")
-//     repair.style.display = "none"
-//     smBanner.style.display = "none"
-//     seasonal.style.display = "none"
-// })
-
+  });
+});
