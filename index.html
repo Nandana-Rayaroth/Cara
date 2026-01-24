@@ -57,7 +57,9 @@
                 <h3>Save more with coupons and up to 45% off...!</h3>
                 <button class="ShopBtn">Shop now</button>
             </div>
+            <!-- <div class="person-flex"> -->
             <img class="person" src="https://cara-ecommerce-website-eosin.vercel.app/Image/Home/Home_img.png">
+            <!-- </div> -->
         </section>
         <section class="aboutHead">
             <img class="about-head-img" src="https://cara-ecommerce-website-eosin.vercel.app/Image/About/a6.jpg">
@@ -292,7 +294,7 @@
                     <option>Large</option>
                 </select>
                 <input type="number" value="1" class="shopping-item-quantity">
-                <button class="ShopBtn">Add To Cart</button>
+                <button class="ShopBtn" id="addToCart">Add To Cart</button>
                 <h4 class="shopping-item-title">Product Details</h4>
                 <span class="shopping-item-description">
                 Discover our latest collection with elegant designs and up to 50% off. Perfect for your
@@ -768,7 +770,7 @@
                     <tbody>
                         <tr>
                             <td>Cart SubTotal</td>
-                            <td>$0</td>
+                            <td id="subtotal">$0</td>
                         </tr>
                         <tr>
                             <td>Shipping</td>
@@ -776,7 +778,7 @@
                         </tr>
                         <tr>
                             <td>Total</td>
-                            <td>$0</td>
+                            <td id="CartTotal">$0</td>
                         </tr>
                     </tbody>
                 </table>

@@ -17,6 +17,7 @@ menuIcon.addEventListener("click", function(){
     })
 })
 
+let totalBillArr = [];
 let shoppingItemSection = document.querySelector(".shoping-item-section");
 let shop = document.getElementById("shop");
 let mainSection = document.querySelector(".mainSection");
@@ -50,6 +51,7 @@ HeaderStyle.forEach(header => {
         header.classList.add("header_Active")
         window.scrollTo(0,0)
         if(header.id === "shop"){
+            ulContainer.classList.remove("sideNav");
             let shopSection = document.querySelector(".sectionShop");
             if (shopSection) {
               shopSection.remove();
@@ -80,7 +82,6 @@ HeaderStyle.forEach(header => {
             repair.style.display = "none";
             smBanner.style.display = "none";
             seasonal.style.display = "none";
-            //end of home
             blogSection.style.display = "none"
             aboutHead.style.display = "none"
             aboutApp.style.display = "none"
@@ -94,6 +95,7 @@ HeaderStyle.forEach(header => {
 
         }
         else if(header.id === "blog"){
+            ulContainer.classList.remove("sideNav");
             let shopSection = document.querySelector(".sectionShop");
             if (shopSection) {
               shopSection.remove();
@@ -134,6 +136,7 @@ HeaderStyle.forEach(header => {
             ShoppingFeaturePrd.style.display = "none"
         }
         else if(header.id === "about"){
+            ulContainer.classList.remove("sideNav");
             let shopSection = document.querySelector(".sectionShop");
             if (shopSection) {
               shopSection.remove();
@@ -174,6 +177,7 @@ HeaderStyle.forEach(header => {
             ShoppingFeaturePrd.style.display = "none";
         }
         else if(header.id === "contact"){
+            ulContainer.classList.remove("sideNav");
             let shopSection = document.querySelector(".sectionShop");
             if (shopSection) {
               shopSection.remove();
@@ -212,6 +216,7 @@ HeaderStyle.forEach(header => {
             ShoppingFeaturePrd.style.display = "none";
         }
         else if(header.id === "cart"){
+            ulContainer.classList.remove("sideNav");
             let shopSection = document.querySelector(".sectionShop");
             if (shopSection) {
               shopSection.remove();
@@ -247,9 +252,10 @@ HeaderStyle.forEach(header => {
             additemSection.style.display = "block"
             cartBillSection.style.display = "flex"
             shoppingItemSection.style.display = "none"
-            ShoppingFeaturePrd.style.display = "none";
+            ShoppingFeaturePrd.style.display = "none";   
         }
         else if(header.id === "home"){
+            ulContainer.classList.remove("sideNav");
             mainSection.style.display = "";
             functionality.style.display = "";
             featureTitle.forEach((item) => (item.style.display = ""));
@@ -271,6 +277,7 @@ HeaderStyle.forEach(header => {
             cartBillSection.style.display = "none";
             shoppingItemSection.style.display = "none"
             ShoppingFeaturePrd.style.display = "none";
+            newLetter.style.display = ""
         }
     })
 })
@@ -281,15 +288,43 @@ products.forEach((product, index) => {
     if(orangeCart){
         orangeCart.addEventListener("click", (e) => {
             e.stopPropagation()
+            const imgSrc = product.querySelector(".prdtImg").src;
+            const name = product.querySelector(".prdctName").innerText
+            const priceText = product.querySelector(".price").innerText
+            const price = parseFloat(priceText.replace("$", ""))
+            
             tbody.innerHTML += `
-                <tr>
-                    <td> </td>
+                <tr data-price="${price}">
+                    <td><img class="cross" src="images/removeBtn.svg" /></td>
+                    <td>
+                        <img src="${imgSrc}"/>
+                    </td>
+                    <td>${name}</td>
+                    <td>$${price}</td>
+                    <td>
+                        <input class="qty" type="number" value="1" min="1" />
+                    </td>
+                    <td class="total">$${price} </td>
                 </tr>
-            `
-
-            console.log("product added to cart")
+            `;
+            updateCartTotal()
         })
     }
+    tbody.addEventListener("input", (e) => {
+        if(e.target.classList.contains("qty")){
+            const row = e.target.closest("tr")
+            const price = Number(row.dataset.price)
+            const qty = Number(e.target.value)
+            row.querySelector(".total").textContent = `$${price * qty}`
+            updateCartTotal()
+        }
+    }) 
+    tbody.addEventListener("click", (e) => {
+        if(e.target.classList.contains("cross")){
+            e.target.closest("tr").remove()
+            updateCartTotal()
+        }
+    })
   product.addEventListener("click", function () {
     window.scrollTo(0, 0);
         HeaderStyle.forEach((item) => {
@@ -309,7 +344,6 @@ products.forEach((product, index) => {
     let random2 = Math.floor(Math.random() * producImages.length);
     let random3 = Math.floor(Math.random() * producImages.length);
     let random4 = Math.floor(Math.random() * producImages.length);
-    console.log(brand, name, price, productImgSrc, index, producImages.length, random1);
 
     r1.src = `${producImages[random1].src}`
     r2.src = `${producImages[random2].src}`
@@ -336,3 +370,50 @@ products.forEach((product, index) => {
 
   });
 });
+
+const addToCartBtn = document.getElementById("addToCart");
+addToCartBtn.addEventListener("click", () => {
+    const imgSrc = document.querySelector(".shopping-item-img").src;
+    const name = document.querySelector(".shoping-item-name").innerText;
+    const priceText = document.querySelector(".shopping-item-price").innerText;
+    const price = parseFloat(priceText.replace("$", ""))
+    const qtyInput = document.querySelector(".shopping-item-quantity");
+    const qty = Number(qtyInput.value)
+    const total = price * qty
+
+    tbody.innerHTML += `
+        <tr data-price="${price}"> 
+            <td><img class="cross" src="images/removeBtn.svg" /></td>
+            <td><img src="${imgSrc}"/></td>
+            <td>${name}</td>
+            <td>$${price}</td>
+            <td>
+                <input class="qty" type="number" value="${qty}" min="1" />
+            </td>
+            <td class="total">$${total}</td>
+        </tr>
+    `;
+    updateCartTotal()
+
+})
+
+const signBtn = document.querySelector(".signBtn");
+signBtn.addEventListener("click", function(){
+    const InputSign = document.querySelector(".signInput");
+  let signInput = InputSign.value
+  const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  let result = regex.test(signInput)
+  if(result) InputSign.value = ""
+})
+
+function updateCartTotal(){
+    let subtotal = 0;
+    document.querySelectorAll(".tbody tr").forEach((row) => {
+        const price = Number(row.dataset.price)
+        const qty = Number(row.querySelector(".qty").value)
+        subtotal += price * qty
+    })
+    document.getElementById("subtotal").textContent = `$${subtotal}`
+    document.getElementById("CartTotal").textContent = `$${subtotal}`;
+
+}
